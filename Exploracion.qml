@@ -181,7 +181,7 @@ Item {
         let t
         if (tieneVoz(it)) t = it.voz
         else if (esLista(it)) t = ""
-        else t = d("Texto: ", "") + it.text
+        else t = it.text
         // Dentro de una lista: cómo recorrerla
         let lista = listaDe(it)
         if (lista && t.indexOf("dos dedos") < 0) {

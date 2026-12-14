@@ -20,7 +20,8 @@ Rectangle {
     property int alinear: Text.AlignHCenter
     signal activado()
 
-    readonly property string voz: (tipo !== '' ? tipo + ', ' : '') + app.paraVoz(texto) +
+    // Solo lo que dice el botón y qué hace (sin "Botón, ..."): así lo pidió Paula
+    readonly property string voz: app.paraVoz(texto) +
                                   (ayuda !== '' && apps.vozDetallada ? '. ' + ayuda : '')
     function activar() { b.activado() }
 

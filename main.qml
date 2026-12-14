@@ -89,12 +89,31 @@ Window {
     // =====================================================================
     // Pantallas
     // =====================================================================
+    // Siempre vertical: si el teléfono se pone apaisado, todo se gira para que
+    // la pantalla quede igual que con el teléfono parado (los botones no cambian de lugar).
+    Item {
+        id: giro
+        readonly property bool apaisado: Qt.platform.os === 'android' && app.width > app.height
+        width: apaisado ? app.height : app.width
+        height: apaisado ? app.width : app.height
+        anchors.centerIn: parent
+        rotation: !apaisado ? 0 : (Screen.orientation === Qt.InvertedLandscapeOrientation ? 90 : -90)
+
     Item {
         id: xApp
         anchors.fill: parent
         anchors.margins: app.fs * 0.3
-        anchors.topMargin: app.fs * 0.3 + SafeArea.margins.top
-        anchors.bottomMargin: app.fs * 0.3 + SafeArea.margins.bottom
+        anchors.topMargin: app.fs * 0.3 + (giro.apaisado ? 0 : SafeArea.margins.top)
+        anchors.bottomMargin: app.fs * 0.3 + (giro.apaisado ? 0 : SafeArea.margins.bottom)
+
+    // Zona de las pantallas (arriba de la barra de abajo)
+    Item {
+        id: zona
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.bottom: barra.top
+        anchors.bottomMargin: app.fs * 0.3
 
         // ---------------- INICIO ----------------
         ColumnLayout {
@@ -118,6 +137,7 @@ Window {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 Layout.preferredHeight: 2
+                Layout.verticalStretchFactor: 2
                 tam: app.fs * 1.6
                 texto: 'Entrenar hoy'
                 ayuda: app.rutinaDeHoy() ? 'Te toca: ' + app.rutinaDeHoy().nombre : 'No encontré las rutinas'
@@ -163,7 +183,7 @@ Window {
             anchors.fill: parent
             spacing: app.fs * 0.3
             visible: app.vista === 'rutinas'
-            property var controles: [tRutinas, lvRutinas, bVolverRut]
+            property var controles: [tRutinas, lvRutinas]
             Boton {
                 id: tRutinas
                 tipo: ''; conMarco: false
@@ -182,13 +202,6 @@ Window {
                 textos: app.listaRutinas.map(function (x) { return x.nombre + '\n' + x.descripcion })
                 onElegido: (i) => clase.abrir(app.listaRutinas[i])
             }
-            Boton {
-                id: bVolverRut
-                Layout.fillWidth: true
-                Layout.preferredHeight: xApp.height * 0.13
-                texto: 'Volver'
-                onActivado: app.irA('inicio')
-            }
         }
 
         // ---------------- CLASE ----------------
@@ -204,7 +217,7 @@ Window {
             anchors.fill: parent
             spacing: app.fs * 0.3
             visible: app.vista === 'registrar'
-            property var controles: [tRegistrar, lvActs, bVolverReg]
+            property var controles: [tRegistrar, lvActs]
             Boton {
                 id: tRegistrar
                 tipo: ''; conMarco: false
@@ -222,13 +235,6 @@ Window {
                 textos: app.actividades.map(function (a) { return a.nombre })
                 onElegido: (i) => app.elegirActividad(i)
             }
-            Boton {
-                id: bVolverReg
-                Layout.fillWidth: true
-                Layout.preferredHeight: xApp.height * 0.13
-                texto: 'Volver'
-                onActivado: app.irA('inicio')
-            }
         }
 
         // ---------------- CANTIDAD ----------------
@@ -237,7 +243,7 @@ Window {
             anchors.fill: parent
             spacing: app.fs * 0.3
             visible: app.vista === 'cantidad'
-            property var controles: [tCantidad, bValor, bMenos, bMas, bDia, bGuardar, bCancelarCant]
+            property var controles: [tCantidad, bValor, bMenos, bMas, bDia]
             Boton {
                 id: tCantidad
                 tipo: ''; conMarco: false
@@ -294,24 +300,6 @@ Window {
                     app.hablar('Día: ' + ['hoy', 'ayer', 'anteayer'][app.diasAtras])
                 }
             }
-            RowLayout {
-                Layout.fillWidth: true
-                Layout.fillHeight: true
-                Layout.preferredHeight: 1
-                spacing: app.fs * 0.3
-                Boton {
-                    id: bGuardar
-                    Layout.fillWidth: true; Layout.fillHeight: true; Layout.preferredWidth: 1
-                    texto: 'Guardar'
-                    onActivado: app.guardarActividad()
-                }
-                Boton {
-                    id: bCancelarCant
-                    Layout.fillWidth: true; Layout.fillHeight: true; Layout.preferredWidth: 1
-                    texto: 'Cancelar'
-                    onActivado: app.irA('registrar')
-                }
-            }
         }
 
         // ---------------- MI REGISTRO ----------------
@@ -320,7 +308,7 @@ Window {
             anchors.fill: parent
             spacing: app.fs * 0.3
             visible: app.vista === 'registro'
-            property var controles: [tRegistro, lvRegistros, bDiaAnt, bDiaSig, bSemana, bVolverHist]
+            property var controles: [tRegistro, lvRegistros, bDiaAnt, bDiaSig]
             Boton {
                 id: tRegistro
                 tipo: ''; conMarco: false
@@ -356,21 +344,6 @@ Window {
                     texto: 'Día siguiente'
                     onActivado: app.moverDia(1)
                 }
-            }
-            Boton {
-                id: bSemana
-                Layout.fillWidth: true
-                Layout.preferredHeight: xApp.height * 0.12
-                texto: 'Resumen de la semana'
-                ayuda: 'Rutinas, judo y minutos de los últimos 7 días, y cómo vienen tu peso y tu cintura'
-                onActivado: app.hablar(app.resumenSemana())
-            }
-            Boton {
-                id: bVolverHist
-                Layout.fillWidth: true
-                Layout.preferredHeight: xApp.height * 0.12
-                texto: 'Volver'
-                onActivado: app.irA('inicio')
             }
         }
 
@@ -413,7 +386,7 @@ Window {
             anchors.fill: parent
             spacing: app.fs * 0.3
             visible: app.vista === 'ayuda'
-            property var controles: [tAyuda, lvAyuda, bVozDet, bDoble, bReiniciar, bVolverAyuda]
+            property var controles: [tAyuda, lvAyuda, bVozDet, bDoble, bReiniciar]
             Boton {
                 id: tAyuda
                 tipo: ''; conMarco: false
@@ -466,18 +439,74 @@ Window {
                     app.hablar('Listo. Empezás la semana 1 del plan.')
                 }, 'ayuda')
             }
-            Boton {
-                id: bVolverAyuda
-                Layout.fillWidth: true
-                Layout.preferredHeight: xApp.height * 0.11
-                texto: 'Volver'
-                onActivado: app.irA('inicio')
-            }
         }
     }
 
+
+    // Barra de abajo, igual en todas las pantallas: a la izquierda la acción
+    // principal de la pantalla (si tiene) y abajo a la derecha, siempre, Atrás
+    // (o Salir en el inicio, que cierra Runik).
+    Item {
+        id: barra
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        height: xApp.height * 0.13
+        Boton {
+            id: bIzq
+            width: (parent.width - app.fs * 0.3) / 2
+            height: parent.height
+            anchors.left: parent.left
+            visible: app.accionIzq !== null
+            texto: app.accionIzq ? app.accionIzq.texto : ''
+            ayuda: app.accionIzq ? app.accionIzq.ayuda : ''
+            onActivado: if (app.accionIzq) app.accionIzq.hacer()
+        }
+        Boton {
+            id: bAtras
+            width: (parent.width - app.fs * 0.3) / 2
+            height: parent.height
+            anchors.right: parent.right
+            tam: app.fs * 1.3
+            texto: app.vista === 'inicio' ? 'Salir' : 'Atrás'
+            ayuda: app.vista === 'inicio' ? 'Cierra la aplicación y Runik' : 'Vuelve a ' + app.destinoAtras()
+            onActivado: app.atras()
+        }
+    }
+    }
+    }
+
+    // Acción de la izquierda de la barra, según la pantalla
+    property var accionIzq: {
+        if (vista === 'clase') return { texto: 'Terminar y guardar', ayuda: 'Guarda en tu registro las series que hiciste', hacer: function () { clase.terminar() } }
+        if (vista === 'cantidad') return { texto: 'Guardar', ayuda: 'Guarda la actividad en tu registro', hacer: function () { app.guardarActividad() } }
+        if (vista === 'registro') return { texto: 'Resumen de la semana', ayuda: 'Rutinas, judo y minutos de los últimos 7 días, y cómo vienen tu peso y tu cintura', hacer: function () { app.hablar(app.resumenSemana()) } }
+        return null
+    }
+    property string vistaAntesClase: 'inicio'
+    function destinoAtras() {
+        if (vista === 'clase') return vistaAntesClase === 'rutinas' ? 'la lista de rutinas. Tu avance queda guardado' : 'el inicio. Tu avance queda guardado'
+        if (vista === 'cantidad') return 'la lista de actividades, sin guardar'
+        if (vista === 'confirmar') return 'atrás sin hacer nada'
+        return 'el inicio'
+    }
+    function atras() {
+        if (vista === 'inicio') { salirDeRunik(); return }
+        if (vista === 'clase') { clase.salir(); return }
+        if (vista === 'cantidad') { irA('registrar'); return }
+        if (vista === 'confirmar') { accionSi = null; irA(vistaNo); return }
+        irA('inicio')
+    }
+    function salirDeRunik() {
+        clase.detener()
+        hablar('Hasta luego, Paula.')
+        tSalir.start()
+    }
+    Timer { id: tSalir; interval: 1500; onTriggered: Qt.quit() }
+
     // Controles de la pantalla que se ve (para las sombras de TalkBack)
-    property var controlesActivos: {
+    property var controlesActivos: controlesDeVista().concat(accionIzq ? [bIzq, bAtras] : [bAtras])
+    function controlesDeVista() {
         switch (vista) {
         case 'inicio': return pInicio.controles
         case 'rutinas': return pRutinas.controles
@@ -546,7 +575,7 @@ Window {
     function irA(v) {
         vista = v
         let t = ''
-        if (v === 'inicio') t = d('Inicio. ' + textoPlan() + ' Abajo tenés: Entrenar hoy, Elegir otra rutina, Registrar actividad, Mi registro y Ayuda.', 'Inicio')
+        if (v === 'inicio') t = d('Inicio. ' + textoPlan() + ' De arriba hacia abajo: Entrenar hoy, Elegir otra rutina, Registrar actividad, Mi registro y Ayuda. Abajo a la derecha, Salir.', 'Inicio')
         else if (v === 'rutinas') { lvRutinas.currentIndex = 0; t = d('Elegir rutina. Hay ' + listaRutinas.length + ' rutinas. Recorrelas con dos dedos hacia arriba o hacia abajo y tocá dos veces para elegir.', 'Elegir rutina') }
         else if (v === 'registrar') { lvActs.currentIndex = 0; t = d('Registrar actividad. Recorré la lista con dos dedos y tocá dos veces la actividad.', 'Registrar actividad') }
         else if (v === 'registro') { cargarDia(); t = tituloDia(diaRegistro) + '. ' + (registrosDia.length === 0 ? 'Sin actividades.' : registrosDia.length + (registrosDia.length === 1 ? ' actividad.' : ' actividades.')) }
@@ -777,7 +806,7 @@ Window {
         { titulo: 'Cómo se usa la app',
           texto: 'Pasá un dedo por la pantalla y te digo qué hay debajo. Para activar un botón, tocá dos veces, sin apuro: si te cuesta, en Ayuda y ajustes podés poner el doble toque en lento o muy lento. ' +
                  'En las listas, deslizá con dos dedos hacia arriba o hacia abajo para ir de un elemento al otro, y tocá dos veces para elegir. ' +
-                 'Con TalkBack prendido funciona igual. En la pantalla de inicio, el botón más grande, arriba, es Entrenar hoy.' },
+                 'Con TalkBack prendido funciona igual. En la pantalla de inicio, el botón más grande, arriba, es Entrenar hoy. En todas las pantallas, abajo a la derecha está Atrás, para volver; en el inicio ese botón se llama Salir y cierra la aplicación.' },
         { titulo: 'Cómo es el plan de 3 meses',
           texto: 'Son 12 semanas. Cada mes tiene tres rutinas: la A, de piernas, glúteos y abdomen; la B, de hombros, espalda, postura y cuello; ' +
                  'y la C, de aire, resistencia, tobillos y equilibrio. Hacé las tres una vez por semana, en días distintos, si podés en días sin judo ' +
@@ -837,15 +866,6 @@ Window {
     }
 
     // Teclado (computadora o teclado bluetooth)
-    Shortcut {
-        sequence: 'Esc'
-        onActivated: {
-            if (app.vista === 'inicio') Qt.quit()
-            else if (app.vista === 'clase') clase.salir()
-            else if (app.vista === 'cantidad') app.irA('registrar')
-            else if (app.vista === 'confirmar') bNo.activar()
-            else app.irA('inicio')
-        }
-    }
+    Shortcut { sequence: 'Esc'; onActivated: app.atras() }
     Shortcut { sequence: 'Space'; enabled: app.vista === 'clase'; onActivated: clase.play() }
 }

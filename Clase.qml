@@ -59,7 +59,7 @@ Item {
     property bool esperandoVoz: false
     property bool vozEmpezo: false
 
-    property var controles: [pantalla, bPlay, bAnterior, bSiguiente, bRepetir, bVelocidad, bTerminar, bSalir]
+    property var controles: [pantalla, bPlay, bAnterior, bSiguiente, bRepetir, bVelocidad]
 
     // =====================================================================
     // Abrir / salir
@@ -89,6 +89,7 @@ Item {
             mensaje = item.descripcion + ' Son ' + rutina.length + ' ejercicios y dura más o menos ' + dur +
                     ' minutos. Tocá dos veces el botón Empezar, que ocupa la parte de arriba de la pantalla.'
         }
+        if (app.vista !== 'clase') app.vistaAntesClase = app.vista
         app.vista = 'clase'
         hablar(titulo + '. ' + mensaje)
     }
@@ -97,7 +98,7 @@ Item {
         detener()
         serieActual = -1
         guardar()
-        app.vista = 'inicio'
+        app.vista = app.vistaAntesClase
         let t = hechas > 0 ? 'Saliste de la rutina. Tu avance queda guardado para la próxima vez.' : 'Saliste de la rutina.'
         hablar(t)
     }
@@ -368,7 +369,7 @@ Item {
         guardar()
         enMarcha = true
         pausado = false
-        siguiente('')
+        siguiente(comienzo ? 'Empezamos la rutina. ' : '')
     }
 
     function play() {
@@ -377,9 +378,9 @@ Item {
         } else if (pausado) {
             pausado = false
             pasoActual--
-            siguiente('Seguimos. ')
+            siguiente('Seguimos con la rutina. ')
         } else {
-            pausar('Pausa. Cuando quieras seguir, tocá dos veces el mismo botón de arriba.')
+            pausar('Rutina pausada. Cuando quieras seguir, tocá dos veces Seguir, el botón grande de arriba.')
         }
     }
     function pausar(t) {
@@ -492,7 +493,7 @@ Item {
         titulo = 'Guardado'
         mensaje = 'Quedó guardado en tu registro de hoy: ' + nombreRutina + ', ' + h + ' de ' + t + ' series' +
                 (minutos > 0 ? ', en ' + minutos + ' minutos' : '') + '. ¡Muy bien, ' + usuario + '! ' +
-                'Para volver al inicio, tocá dos veces Salir, abajo a la derecha.'
+                'Para volver, tocá dos veces Atrás, abajo a la derecha.'
         hablar(mensaje)
     }
 
@@ -521,7 +522,9 @@ Item {
             id: pantalla
             tipo: ''
             Layout.fillWidth: true
+            Layout.fillHeight: true
             Layout.preferredHeight: r.height * 0.24
+            Layout.verticalStretchFactor: 3
             tam: app.fs * 1.1
             texto: r.titulo + '\n' + r.porcentaje + '%'
             alinear: Text.AlignHCenter
@@ -535,16 +538,20 @@ Item {
         Boton {
             id: bPlay
             Layout.fillWidth: true
-            Layout.preferredHeight: r.height * 0.28
+            Layout.fillHeight: true
+            Layout.preferredHeight: r.height * 0.30
+            Layout.verticalStretchFactor: 4
             tam: app.fs * 2
-            texto: !r.enMarcha ? 'Empezar' : (r.pausado ? 'Seguir' : 'Pausa')
+            texto: !r.enMarcha ? 'Empezar' : (r.pausado ? 'Seguir' : 'Pausar')
             marcado: r.enMarcha && !r.pausado
-            ayuda: !r.enMarcha ? 'Arranca la rutina con la profesora' : (r.pausado ? 'Sigue la rutina donde quedó' : 'Pausa la rutina')
+            ayuda: !r.enMarcha ? 'Empieza la rutina con la profesora' : (r.pausado ? 'La rutina está pausada. Sigue donde quedó' : 'Detiene la rutina hasta que toques Seguir')
             onActivado: r.play()
         }
         RowLayout {
             Layout.fillWidth: true
-            Layout.preferredHeight: r.height * 0.13
+            Layout.fillHeight: true
+            Layout.preferredHeight: r.height * 0.15
+            Layout.verticalStretchFactor: 2
             spacing: app.fs * 0.3
             Boton {
                 id: bAnterior
@@ -562,7 +569,9 @@ Item {
         }
         RowLayout {
             Layout.fillWidth: true
-            Layout.preferredHeight: r.height * 0.13
+            Layout.fillHeight: true
+            Layout.preferredHeight: r.height * 0.15
+            Layout.verticalStretchFactor: 2
             spacing: app.fs * 0.3
             Boton {
                 id: bRepetir
@@ -577,25 +586,6 @@ Item {
                 texto: 'Velocidad ' + r.nombresVel[r.velocidad]
                 ayuda: 'Tocá dos veces para cambiarla'
                 onActivado: r.cambiarVelocidad()
-            }
-        }
-        RowLayout {
-            Layout.fillWidth: true
-            Layout.preferredHeight: r.height * 0.13
-            spacing: app.fs * 0.3
-            Boton {
-                id: bTerminar
-                Layout.fillWidth: true; Layout.fillHeight: true; Layout.preferredWidth: 1
-                texto: 'Terminar y guardar'
-                ayuda: 'Guarda en tu registro las series que hiciste'
-                onActivado: r.terminar()
-            }
-            Boton {
-                id: bSalir
-                Layout.fillWidth: true; Layout.fillHeight: true; Layout.preferredWidth: 1
-                texto: 'Salir'
-                ayuda: 'Vuelve al inicio. Tu avance queda guardado'
-                onActivado: r.salir()
             }
         }
     }

@@ -6,6 +6,9 @@ App QML para [Runik](https://github.com/nextsigner/runik) hecha para **Paula** (
 Usa el **modo exploración** de [hegel](https://github.com/nextsigner/hegel) (`Exploracion.qml` + `Sombra.qml`), siempre activo:
 - **Pasar un dedo**: dice qué hay debajo ("Botón, Entrenar hoy. Te toca: …").
 - **Doble toque**: activa. Sin TalkBack, la app lo detecta sola y deja hasta 1,2 s entre los dos toques (botón **Doble toque: normal / lento / muy lento** en Ayuda: 0,8 / 1,2 / 1,8 s).
+- Las voces dicen solo el nombre del botón y qué hace (sin "Botón, …").
+- **Siempre vertical**: con el teléfono apaisado la app se gira sola para verse igual que parado.
+- **Abajo a la derecha, siempre "Atrás"** (vuelve a la pantalla anterior); en el inicio se llama **"Salir"** y cierra Runik. Abajo a la izquierda, la acción principal de la pantalla (Terminar y guardar, Guardar, Resumen de la semana).
 - **Listas**: deslizar con **dos dedos** arriba/abajo para ir de un elemento a otro.
 - Con TalkBack: Runik con `accesibilidad.exploracionPropia` le pasa el dedo a la app; si no, quedan las sombras.
 - Pantallas de pocos botones, grandes, en columna, texto blanco en negrita sobre negro.
