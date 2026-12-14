@@ -1,0 +1,121 @@
+{
+  "nombre": "Mes 3, rutina A: potencia de piernas y glúteos",
+  "descripcion": "Semanas 9 a 12. Potencia para la competencia.",
+  "usuario": "Paula",
+  "mes": 3,
+  "tipo": "A",
+  "segDescanso": 40,
+  "ejercicios": [
+    {
+      "actividad": "marcha_en_el_lugar",
+      "nombre": "marcha en el lugar",
+      "series": 1,
+      "reps": 120,
+      "unidad": "segundos",
+      "prep": 4,
+      "explicacion": "Calentamos. De pie, con una mano apoyada en la pared si te da más seguridad. Marchá en el lugar levantando las rodillas a una altura cómoda y moviendo los brazos. Respirá por la nariz y soltá el aire por la boca."
+    },
+    {
+      "actividad": "circulos_cadera",
+      "nombre": "círculos de cadera",
+      "series": 1,
+      "reps": 10,
+      "segRep": 3,
+      "explicacion": "De pie, pies separados al ancho de los hombros y las manos en la cintura. Dibujá círculos grandes y lentos con la cadera, como con un aro. La mitad hacia un lado y la mitad hacia el otro."
+    },
+    {
+      "actividad": "sentadilla_peso",
+      "nombre": "sentadilla profunda con peso",
+      "series": 4,
+      "reps": 10,
+      "segRep": 5,
+      "explicacion": "Sostené la pesa o la botella más pesada con las dos manos pegada al pecho. Bajá contando tres tiempos, llevando la cola hacia atrás y abajo hasta rozar la silla, y subí rápido y fuerte, como cuando entrás una técnica. Rodillas en la dirección de los pies, espalda derecha."
+    },
+    {
+      "actividad": "sentadilla_bulgara",
+      "nombre": "sentadilla búlgara",
+      "series": 3,
+      "reps": 8,
+      "segRep": 4,
+      "lados": [
+        "pierna derecha adelante",
+        "pierna izquierda adelante"
+      ],
+      "explicacion": "De espaldas a la silla, que está firme contra la pared, a un paso largo de distancia, y con una mano en la pared para el equilibrio. Apoyá el empeine del pie de atrás sobre el asiento. Bajá doblando la pierna de adelante, con el tronco apenas inclinado, hasta que el muslo quede casi paralelo al piso, y subí empujando con el talón. Primero trabaja la pierna derecha, que queda adelante."
+    },
+    {
+      "actividad": "hip_thrust",
+      "nombre": "puente con la espalda en el sillón",
+      "series": 3,
+      "reps": 12,
+      "segRep": 4,
+      "explicacion": "Sentada en el piso de espaldas a un sillón o al borde firme de la cama. Apoyá la parte de arriba de la espalda, debajo de los omóplatos, en el borde. Rodillas dobladas, pies apoyados. Poné una botella o pesa sobre la cadera, sostenida con las manos. Empujá con los talones y subí la cadera hasta que el cuerpo quede como una mesa, apretando fuerte la cola. Bajá despacio sin tocar el piso."
+    },
+    {
+      "actividad": "puente_una_pierna",
+      "nombre": "puente a una pierna",
+      "series": 3,
+      "reps": 10,
+      "segRep": 4,
+      "lados": [
+        "apoyando el pie derecho",
+        "apoyando el pie izquierdo"
+      ],
+      "explicacion": "Acostada boca arriba, rodillas dobladas. Estirá una pierna en línea con el muslo de la otra. Empujando con el talón del pie apoyado, subí la cadera sin que se tuerza hacia un costado, y bajá despacio. Primero apoyando el pie derecho y después el izquierdo."
+    },
+    {
+      "actividad": "peso_muerto_una_pierna",
+      "nombre": "peso muerto a una pierna con apoyo",
+      "series": 2,
+      "reps": 8,
+      "segRep": 4,
+      "lados": [
+        "parada sobre la pierna derecha",
+        "parada sobre la pierna izquierda"
+      ],
+      "explicacion": "De costado a la pared, con la mano de ese lado apoyada. En la otra mano, una botella o pesa. Parada sobre una pierna, con la rodilla apenas doblada, inclinate hacia adelante con la espalda recta mientras la otra pierna se estira hacia atrás, como una balanza. Bajá hasta donde puedas sin girar la cadera y volvé apretando la cola."
+    },
+    {
+      "actividad": "elevar_talones",
+      "nombre": "elevación de talones a un pie",
+      "series": 2,
+      "reps": 15,
+      "segRep": 3,
+      "lados": [
+        "pie derecho",
+        "pie izquierdo"
+      ],
+      "explicacion": "De pie frente a la pared, con las dos manos apoyadas. Levantá un pie, doblando la rodilla hacia atrás, y quedate sobre el otro. Subí en punta de pie, sostené un segundo y bajá despacio. Primero sobre el pie derecho y después sobre el izquierdo."
+    },
+    {
+      "actividad": "plancha",
+      "nombre": "plancha",
+      "series": 3,
+      "reps": 45,
+      "unidad": "segundos",
+      "prep": 8,
+      "explicacion": "Boca abajo, antebrazos apoyados con los codos justo debajo de los hombros, y las puntas de los pies apoyadas. Despegá el cuerpo hasta formar una línea recta de los talones a la cabeza. Apretá la panza y la cola, y respirá. Si no llegás al final, apoyá las rodillas y seguí."
+    },
+    {
+      "actividad": "pallof_banda",
+      "nombre": "press antirotación con banda",
+      "series": 3,
+      "reps": 10,
+      "segRep": 4,
+      "lados": [
+        "puerta a tu derecha",
+        "puerta a tu izquierda"
+      ],
+      "explicacion": "Atá la banda a la manija de una puerta cerrada, a la altura del pecho. Parate de costado a la puerta, a un paso, y agarrá la banda con las dos manos contra el pecho. Pies firmes, rodillas apenas dobladas. Estirá los brazos hacia adelante sin dejar que la banda te gire el cuerpo, aguantá dos segundos y volvé. Es la fuerza que usás para no dejarte girar en el agarre."
+    },
+    {
+      "actividad": "respiracion",
+      "nombre": "respiración para volver a la calma",
+      "series": 1,
+      "reps": 60,
+      "unidad": "segundos",
+      "prep": 6,
+      "explicacion": "Acostada boca arriba, una mano en el pecho y la otra en la panza. Tomá aire por la nariz inflando la panza en cuatro tiempos, y soltalo por la boca en seis tiempos. La mano del pecho casi no se mueve. Aflojá los hombros y la mandíbula."
+    }
+  ]
+}

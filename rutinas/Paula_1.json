@@ -1,0 +1,106 @@
+{
+  "nombre": "Mes 1, rutina A: piernas, glúteos y abdomen",
+  "descripcion": "Semanas 1 a 4. Base y técnica.",
+  "usuario": "Paula",
+  "mes": 1,
+  "tipo": "A",
+  "segDescanso": 40,
+  "ejercicios": [
+    {
+      "actividad": "marcha_en_el_lugar",
+      "nombre": "marcha en el lugar",
+      "series": 1,
+      "reps": 120,
+      "unidad": "segundos",
+      "prep": 4,
+      "explicacion": "Calentamos. De pie, con una mano apoyada en la pared si te da más seguridad. Marchá en el lugar levantando las rodillas a una altura cómoda y moviendo los brazos. Respirá por la nariz y soltá el aire por la boca."
+    },
+    {
+      "actividad": "circulos_tobillo",
+      "nombre": "círculos de tobillo",
+      "series": 1,
+      "reps": 10,
+      "segRep": 2,
+      "lados": [
+        "pie derecho",
+        "pie izquierdo"
+      ],
+      "explicacion": "De pie, con una mano en la pared. Apoyá solo la punta del pie derecho en el piso y dibujá círculos lentos y grandes con el tobillo. Cada círculo cuenta uno. Después cambiamos de pie."
+    },
+    {
+      "actividad": "sentadilla_silla",
+      "nombre": "sentadilla a la silla",
+      "series": 3,
+      "reps": 12,
+      "segRep": 4,
+      "explicacion": "Poné la silla firme detrás tuyo, contra la pared, y tocá el asiento con la parte de atrás de las piernas para saber dónde está. Pies separados al ancho de la cadera, puntas apenas hacia afuera. Llevá la cola hacia atrás como para sentarte, rozá el asiento sin descansar y subí empujando con los talones. Las rodillas van en la misma dirección que los pies, sin juntarse hacia adentro. Brazos hacia adelante para equilibrarte."
+    },
+    {
+      "actividad": "puente_gluteos",
+      "nombre": "puente de glúteos",
+      "series": 3,
+      "reps": 15,
+      "segRep": 3,
+      "explicacion": "Acostada boca arriba en la colchoneta, rodillas dobladas y plantas de los pies apoyadas, separadas al ancho de la cadera. Con los dedos buscá los talones: tienen que quedar a un palmo de la cola. Apretá la cola y subí la cadera hasta formar una línea recta de las rodillas a los hombros. Arriba apretá fuerte un segundo y bajá despacio."
+    },
+    {
+      "actividad": "patada_gluteo",
+      "nombre": "patada de glúteo en cuatro apoyos",
+      "series": 2,
+      "reps": 12,
+      "segRep": 3,
+      "lados": [
+        "pierna derecha",
+        "pierna izquierda"
+      ],
+      "explicacion": "En cuatro apoyos: manos debajo de los hombros y rodillas debajo de la cadera. Mantené la rodilla doblada en ángulo recto y empujá la planta del pie hacia el techo, sin arquear la espalda baja ni girar la cadera. Subí y bajá controlando. Primero la pierna derecha, después la izquierda."
+    },
+    {
+      "actividad": "almeja",
+      "nombre": "la almeja",
+      "series": 2,
+      "reps": 15,
+      "segRep": 2,
+      "lados": [
+        "pierna derecha arriba",
+        "pierna izquierda arriba"
+      ],
+      "explicacion": "Acostada de costado, con la cabeza apoyada en el brazo de abajo, rodillas dobladas y talones juntos. Sin separar los talones, abrí la rodilla de arriba como una almeja que se abre, y cerrá despacio. La cadera no se va hacia atrás: podés tocarla con la mano de arriba para controlarla. Primero acostada sobre el lado izquierdo, con la pierna derecha arriba; después nos damos vuelta."
+    },
+    {
+      "actividad": "elevar_talones",
+      "nombre": "elevación de talones",
+      "series": 3,
+      "reps": 15,
+      "segRep": 2,
+      "explicacion": "De pie frente a la pared, con las dos manos apoyadas a la altura del pecho. Subí en punta de pie lo más alto que puedas, sostené un segundo y bajá despacio. Fortalece tobillos y pantorrillas."
+    },
+    {
+      "actividad": "plancha",
+      "nombre": "plancha con rodillas apoyadas",
+      "series": 3,
+      "reps": 20,
+      "unidad": "segundos",
+      "prep": 8,
+      "explicacion": "Boca abajo, apoyá los antebrazos con los codos justo debajo de los hombros, y las rodillas en la colchoneta. Despegá la cadera hasta formar una línea recta de las rodillas a la cabeza. Apretá la panza como si fueras a recibir un golpe, y respirá tranquila. No dejes caer la cadera."
+    },
+    {
+      "actividad": "bicho_muerto",
+      "nombre": "el bicho muerto",
+      "series": 2,
+      "reps": 10,
+      "segRep": 4,
+      "prep": 8,
+      "explicacion": "Boca arriba, brazos estirados hacia el techo y rodillas dobladas en el aire, en ángulo recto. Apretá la espalda baja contra la colchoneta. Estirá el brazo derecho hacia atrás de la cabeza y la pierna izquierda hacia adelante, sin tocar el piso, y volvé. Después el otro brazo con la otra pierna. Cada movimiento cuenta uno. La espalda baja nunca se despega."
+    },
+    {
+      "actividad": "respiracion",
+      "nombre": "respiración para volver a la calma",
+      "series": 1,
+      "reps": 60,
+      "unidad": "segundos",
+      "prep": 6,
+      "explicacion": "Acostada boca arriba, una mano en el pecho y la otra en la panza. Tomá aire por la nariz inflando la panza en cuatro tiempos, y soltalo por la boca en seis tiempos. La mano del pecho casi no se mueve. Aflojá los hombros y la mandíbula."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "nombre": "Movilidad y prevención antes del judo",
+  "descripcion": "Unos 15 minutos para preparar tobillos, rodillas, caderas, hombros y cuello antes de cada entrenamiento de judo.",
+  "usuario": "Paula",
+  "mes": 0,
+  "tipo": "M",
+  "segDescanso": 10,
+  "ejercicios": [
+    {
+      "actividad": "marcha_en_el_lugar",
+      "nombre": "marcha en el lugar",
+      "series": 1,
+      "reps": 90,
+      "unidad": "segundos",
+      "prep": 4,
+      "explicacion": "Calentamos. De pie, con una mano apoyada en la pared si te da más seguridad. Marchá en el lugar levantando las rodillas a una altura cómoda y moviendo los brazos. Respirá por la nariz y soltá el aire por la boca."
+    },
+    {
+      "actividad": "circulos_tobillo",
+      "nombre": "círculos de tobillo",
+      "series": 1,
+      "reps": 10,
+      "segRep": 2,
+      "lados": [
+        "pie derecho",
+        "pie izquierdo"
+      ],
+      "explicacion": "De pie, con una mano en la pared. Apoyá solo la punta del pie derecho en el piso y dibujá círculos lentos y grandes con el tobillo. Cada círculo cuenta uno. Después cambiamos de pie."
+    },
+    {
+      "actividad": "circulos_cadera",
+      "nombre": "círculos de cadera",
+      "series": 1,
+      "reps": 10,
+      "segRep": 3,
+      "explicacion": "De pie, pies separados al ancho de los hombros y las manos en la cintura. Dibujá círculos grandes y lentos con la cadera, como con un aro. La mitad hacia un lado y la mitad hacia el otro."
+    },
+    {
+      "actividad": "rotar_hombros",
+      "nombre": "círculos de hombros",
+      "series": 1,
+      "reps": 15,
+      "segRep": 2,
+      "explicacion": "De pie o sentada, brazos sueltos al costado del cuerpo. Subí los hombros hacia las orejas, llevalos hacia atrás y bajalos, como dibujando un círculo grande. Siempre hacia atrás, despacio."
+    },
+    {
+      "actividad": "movilidad_cuello",
+      "nombre": "movilidad suave de cuello",
+      "series": 1,
+      "reps": 8,
+      "segRep": 4,
+      "explicacion": "Sentada o de pie, espalda derecha. Movimientos lentos y cortos, sin forzar. Primero llevá el mentón hacia el pecho y volvé al centro. Después girá la cabeza hacia un hombro, al centro, y hacia el otro. Cada movimiento cuenta uno. Nunca circular ni brusco."
+    },
+    {
+      "actividad": "retraccion_menton",
+      "nombre": "mentón hacia atrás",
+      "series": 1,
+      "reps": 8,
+      "segRep": 4,
+      "explicacion": "Sentada derecha en la silla, sin apoyar la espalda. Con la cabeza mirando al frente, llevala hacia atrás como haciendo papada, sin bajar ni subir el mentón. Podés poner un dedo en el mentón para sentir el movimiento. Sostené dos segundos y soltá. Alinea el cuello y mejora la postura."
+    },
+    {
+      "actividad": "puente_gluteos",
+      "nombre": "puente de glúteos",
+      "series": 1,
+      "reps": 12,
+      "segRep": 3,
+      "explicacion": "Acostada boca arriba en la colchoneta, rodillas dobladas y plantas de los pies apoyadas, separadas al ancho de la cadera. Con los dedos buscá los talones: tienen que quedar a un palmo de la cola. Apretá la cola y subí la cadera hasta formar una línea recta de las rodillas a los hombros. Arriba apretá fuerte un segundo y bajá despacio."
+    },
+    {
+      "actividad": "almeja",
+      "nombre": "la almeja",
+      "series": 1,
+      "reps": 12,
+      "segRep": 2,
+      "lados": [
+        "pierna derecha arriba",
+        "pierna izquierda arriba"
+      ],
+      "explicacion": "Acostada de costado, con la cabeza apoyada en el brazo de abajo, rodillas dobladas y talones juntos. Sin separar los talones, abrí la rodilla de arriba como una almeja que se abre, y cerrá despacio. La cadera no se va hacia atrás: podés tocarla con la mano de arriba para controlarla. Primero acostada sobre el lado izquierdo, con la pierna derecha arriba; después nos damos vuelta."
+    },
+    {
+      "actividad": "elevar_talones",
+      "nombre": "elevación de talones",
+      "series": 1,
+      "reps": 15,
+      "segRep": 2,
+      "explicacion": "De pie frente a la pared, con las dos manos apoyadas a la altura del pecho. Subí en punta de pie lo más alto que puedas, sostené un segundo y bajá despacio. Fortalece tobillos y pantorrillas."
+    },
+    {
+      "actividad": "equilibrio_un_pie",
+      "nombre": "equilibrio en un pie",
+      "series": 1,
+      "reps": 20,
+      "unidad": "segundos",
+      "lados": [
+        "parada sobre el pie derecho",
+        "parada sobre el pie izquierdo"
+      ],
+      "prep": 6,
+      "explicacion": "Parada al lado de la pared, con una mano apoyada. Levantá un pie y quedate sobre el otro, con la rodilla apenas doblada. Cuando te sientas firme, separá un poco la mano de la pared, sin alejarla. Fortalece el tobillo y la rodilla."
+    }
+  ]
+}

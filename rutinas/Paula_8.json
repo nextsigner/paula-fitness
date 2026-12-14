@@ -1,0 +1,142 @@
+{
+  "nombre": "Mes 3, rutina B: hombros blindados, cuello y postura de competencia",
+  "descripcion": "Semanas 9 a 12. Potencia para la competencia.",
+  "usuario": "Paula",
+  "mes": 3,
+  "tipo": "B",
+  "segDescanso": 40,
+  "ejercicios": [
+    {
+      "actividad": "rotar_hombros",
+      "nombre": "círculos de hombros",
+      "series": 1,
+      "reps": 20,
+      "segRep": 2,
+      "explicacion": "De pie o sentada, brazos sueltos al costado del cuerpo. Subí los hombros hacia las orejas, llevalos hacia atrás y bajalos, como dibujando un círculo grande. Siempre hacia atrás, despacio."
+    },
+    {
+      "actividad": "flexion_cuello",
+      "nombre": "mentón atrás acostada",
+      "series": 3,
+      "reps": 12,
+      "segRep": 4,
+      "explicacion": "Boca arriba, rodillas dobladas. Llevá el mentón hacia atrás haciendo papada y despegá la cabeza apenas uno o dos centímetros de la colchoneta. Sostené dos segundos y bajá despacio. Fortalece la parte de adelante del cuello, que te protege en las caídas."
+    },
+    {
+      "actividad": "isometria_cuello",
+      "nombre": "isometría de cuello adelante y atrás",
+      "series": 3,
+      "reps": 20,
+      "unidad": "segundos",
+      "lados": [
+        "empujando hacia adelante",
+        "empujando hacia atrás"
+      ],
+      "prep": 6,
+      "explicacion": "Sentada derecha. Apoyá la palma de la mano en la frente y empujá la cabeza contra la mano, mientras la mano no la deja moverse: la cabeza queda quieta. Usá la mitad de tu fuerza, sin dolor, y seguí respirando. Después las dos manos van atrás de la cabeza y empujás hacia atrás."
+    },
+    {
+      "actividad": "isometria_cuello",
+      "nombre": "isometría de cuello a los costados",
+      "series": 3,
+      "reps": 20,
+      "unidad": "segundos",
+      "lados": [
+        "lado derecho",
+        "lado izquierdo"
+      ],
+      "prep": 6,
+      "explicacion": "Sentada derecha. Apoyá la mano derecha en la sien derecha, arriba de la oreja. Empujá la cabeza hacia la mano y que la mano no la deje moverse. La mitad de tu fuerza, sin dolor, y respirando. Después del lado izquierdo."
+    },
+    {
+      "actividad": "extension_cuello",
+      "nombre": "cuello en cuatro apoyos",
+      "series": 2,
+      "reps": 10,
+      "segRep": 4,
+      "explicacion": "En cuatro apoyos, espalda recta. Bajá la cabeza despacio como para mirarte el ombligo, y volvé a subirla hasta que quede en línea con la espalda, no más arriba. Movimiento lento, sin tirar la cabeza hacia atrás."
+    },
+    {
+      "actividad": "remo_pesas",
+      "nombre": "remo a un brazo con apoyo en la silla",
+      "series": 3,
+      "reps": 10,
+      "segRep": 3,
+      "lados": [
+        "brazo derecho",
+        "brazo izquierdo"
+      ],
+      "explicacion": "Parada al lado de la silla. Apoyá la mano libre y la rodilla del mismo lado en el asiento, con la espalda recta como una mesa. Con la pesa en la otra mano, tirá el codo hacia arriba y atrás, rozando el cuerpo, hasta que la pesa llegue a la cintura. Bajá despacio. Primero tira el brazo derecho."
+    },
+    {
+      "actividad": "press_hombros",
+      "nombre": "press de hombros sentada",
+      "series": 3,
+      "reps": 12,
+      "segRep": 3,
+      "explicacion": "Sentada derecha en la silla, una botella o pesa en cada mano a la altura de los hombros, palmas hacia adelante. Empujá hacia arriba hasta casi estirar los brazos, sin arquear la espalda, y bajá despacio hasta los hombros."
+    },
+    {
+      "actividad": "separar_banda",
+      "nombre": "separar la banda",
+      "series": 3,
+      "reps": 15,
+      "segRep": 3,
+      "explicacion": "De pie, brazos estirados hacia adelante a la altura de los hombros, agarrando la banda con las dos manos, palmas hacia abajo. Abrí los brazos hacia los costados estirando la banda hasta que toque el pecho, juntando los omóplatos. Volvé despacio."
+    },
+    {
+      "actividad": "rotacion_externa_banda",
+      "nombre": "rotación de hombro con banda",
+      "series": 2,
+      "reps": 15,
+      "segRep": 3,
+      "lados": [
+        "mano derecha",
+        "mano izquierda"
+      ],
+      "explicacion": "De pie o sentada. Agarrá la banda con las dos manos, palmas hacia arriba, codos doblados en ángulo recto y pegados a la cintura. Sin despegar el codo del cuerpo, abrí una mano hacia afuera estirando la banda, y volvé despacio. La otra mano queda quieta. Protege el hombro en las caídas y en los agarres."
+    },
+    {
+      "actividad": "flexiones",
+      "nombre": "flexiones en el piso",
+      "series": 3,
+      "reps": 10,
+      "segRep": 3,
+      "explicacion": "Boca abajo, manos apoyadas un poco más abiertas que los hombros. Si cuesta, apoyá las rodillas. Con el cuerpo recto, bajá el pecho doblando los codos, que van un poco pegados al cuerpo, y empujá hasta estirar los brazos."
+    },
+    {
+      "actividad": "plancha_lateral",
+      "nombre": "plancha lateral",
+      "series": 2,
+      "reps": 25,
+      "unidad": "segundos",
+      "lados": [
+        "apoyada sobre el brazo derecho",
+        "apoyada sobre el brazo izquierdo"
+      ],
+      "prep": 8,
+      "explicacion": "Acostada de costado, con el codo apoyado justo debajo del hombro y las piernas estiradas, un pie encima del otro. Despegá la cadera hasta que el cuerpo quede recto de los pies a la cabeza. Si cuesta, apoyá la rodilla de abajo."
+    },
+    {
+      "actividad": "superman",
+      "nombre": "superman",
+      "series": 2,
+      "reps": 12,
+      "segRep": 3,
+      "explicacion": "Boca abajo, frente apoyada en la toalla, brazos estirados hacia adelante en forma de Y. Apretá la cola y despegá a la vez los brazos y las piernas unos centímetros del piso. La cabeza sigue mirando al piso, sin levantarla. Sostené un segundo y bajá."
+    },
+    {
+      "actividad": "estiramiento_pecho",
+      "nombre": "estiramiento de pecho en la pared",
+      "series": 1,
+      "reps": 30,
+      "unidad": "segundos",
+      "lados": [
+        "brazo derecho",
+        "brazo izquierdo"
+      ],
+      "prep": 6,
+      "explicacion": "De costado a la pared. Apoyá el antebrazo en la pared, con el codo a la altura del hombro. Girá el cuerpo suavemente hacia el lado contrario hasta sentir que se estira el pecho. Sin dolor, respirando tranquila."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "nombre": "Mes 2, rutina C: resistencia tipo combate",
+  "descripcion": "Semanas 5 a 8. Trabajo de 40 segundos y descanso corto, como los cambios de ritmo de un combate.",
+  "usuario": "Paula",
+  "mes": 2,
+  "tipo": "C",
+  "segDescanso": 20,
+  "ejercicios": [
+    {
+      "actividad": "marcha_en_el_lugar",
+      "nombre": "marcha en el lugar",
+      "series": 1,
+      "reps": 120,
+      "unidad": "segundos",
+      "prep": 4,
+      "explicacion": "Calentamos. De pie, con una mano apoyada en la pared si te da más seguridad. Marchá en el lugar levantando las rodillas a una altura cómoda y moviendo los brazos. Respirá por la nariz y soltá el aire por la boca."
+    },
+    {
+      "actividad": "levantar_rodillas",
+      "nombre": "rodillas arriba",
+      "series": 6,
+      "reps": 40,
+      "unidad": "segundos",
+      "explicacion": "Marchá rápido en el lugar subiendo las rodillas hacia la cadera y moviendo fuerte los brazos, sin saltar, así cuidamos las rodillas. Si te falta mucho el aire, bajá el ritmo pero no pares."
+    },
+    {
+      "actividad": "uchikomi_sombra",
+      "nombre": "entradas de judo en sombra",
+      "series": 5,
+      "reps": 40,
+      "unidad": "segundos",
+      "explicacion": "En tu guardia, imaginá que tenés el agarre de solapa y manga. Hacé entradas seguidas de tu técnica preferida, sin compañera: tirás, entrás, girás y volvés a la guardia. Rápido pero con buena técnica, siempre con las rodillas dobladas y en la misma dirección que los pies."
+    },
+    {
+      "actividad": "sentadilla_silla",
+      "nombre": "sentadillas rápidas a la silla",
+      "series": 4,
+      "reps": 30,
+      "unidad": "segundos",
+      "explicacion": "La silla firme detrás tuyo. Hacé sentadillas rozando el asiento, a un ritmo rápido pero controlado, sin sentarte. Brazos hacia adelante. Si te cansás mucho, hacelas más despacio, pero no pares."
+    },
+    {
+      "actividad": "golpes_al_aire",
+      "nombre": "golpes al aire",
+      "series": 4,
+      "reps": 40,
+      "unidad": "segundos",
+      "explicacion": "Pies firmes y rodillas dobladas. Tirá golpes rectos hacia adelante alternando los brazos, rápido, girando un poco el tronco y sin estirar del todo los codos. Apretá la panza en cada golpe y soltá el aire."
+    },
+    {
+      "actividad": "desplazamiento_lateral",
+      "nombre": "desplazamiento lateral",
+      "series": 4,
+      "reps": 40,
+      "unidad": "segundos",
+      "explicacion": "Con las rodillas dobladas, como en guardia baja. Dá dos pasos cortos hacia la derecha y dos hacia la izquierda, sin cruzar los pies. Si querés seguridad, hacelo de frente a la pared, rozándola con la punta de los dedos."
+    },
+    {
+      "actividad": "escalador",
+      "nombre": "escalador con las manos en la silla",
+      "series": 4,
+      "reps": 30,
+      "unidad": "segundos",
+      "explicacion": "La silla firme contra la pared. Apoyá las manos en el asiento y llevá los pies hacia atrás hasta quedar inclinada como una tabla. Llevá una rodilla hacia el pecho y volvé, y después la otra, rápido y alternando, como si corrieras. La cadera no sube."
+    },
+    {
+      "actividad": "equilibrio_un_pie",
+      "nombre": "equilibrio en un pie",
+      "series": 2,
+      "reps": 40,
+      "unidad": "segundos",
+      "lados": [
+        "parada sobre el pie derecho",
+        "parada sobre el pie izquierdo"
+      ],
+      "prep": 6,
+      "explicacion": "Parada al lado de la pared, con una mano apoyada. Levantá un pie y quedate sobre el otro, con la rodilla apenas doblada. Cuando te sientas firme, separá un poco la mano de la pared, sin alejarla. Fortalece el tobillo y la rodilla."
+    },
+    {
+      "actividad": "respiracion",
+      "nombre": "respiración para volver a la calma",
+      "series": 1,
+      "reps": 90,
+      "unidad": "segundos",
+      "prep": 6,
+      "explicacion": "Acostada boca arriba, una mano en el pecho y la otra en la panza. Tomá aire por la nariz inflando la panza en cuatro tiempos, y soltalo por la boca en seis tiempos. La mano del pecho casi no se mueve. Aflojá los hombros y la mandíbula."
+    }
+  ]
+}

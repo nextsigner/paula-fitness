@@ -1,0 +1,114 @@
+{
+  "nombre": "Mes 2, rutina A: piernas y glúteos con peso",
+  "descripcion": "Semanas 5 a 8. Fuerza con peso.",
+  "usuario": "Paula",
+  "mes": 2,
+  "tipo": "A",
+  "segDescanso": 40,
+  "ejercicios": [
+    {
+      "actividad": "marcha_en_el_lugar",
+      "nombre": "marcha en el lugar",
+      "series": 1,
+      "reps": 120,
+      "unidad": "segundos",
+      "prep": 4,
+      "explicacion": "Calentamos. De pie, con una mano apoyada en la pared si te da más seguridad. Marchá en el lugar levantando las rodillas a una altura cómoda y moviendo los brazos. Respirá por la nariz y soltá el aire por la boca."
+    },
+    {
+      "actividad": "circulos_cadera",
+      "nombre": "círculos de cadera",
+      "series": 1,
+      "reps": 10,
+      "segRep": 3,
+      "explicacion": "De pie, pies separados al ancho de los hombros y las manos en la cintura. Dibujá círculos grandes y lentos con la cadera, como con un aro. La mitad hacia un lado y la mitad hacia el otro."
+    },
+    {
+      "actividad": "sentadilla_peso",
+      "nombre": "sentadilla con peso",
+      "series": 4,
+      "reps": 12,
+      "segRep": 4,
+      "explicacion": "Como la sentadilla a la silla, pero sosteniendo una botella o una pesa con las dos manos, pegada al pecho. Dejá la silla detrás como referencia: rozá el asiento con la cola y subí sin sentarte, empujando con los talones y apretando la cola arriba. Espalda derecha y pecho alto."
+    },
+    {
+      "actividad": "peso_muerto_rumano",
+      "nombre": "peso muerto rumano",
+      "series": 3,
+      "reps": 12,
+      "segRep": 4,
+      "explicacion": "De pie, pies al ancho de la cadera, una botella o pesa en cada mano delante de los muslos. Rodillas apenas dobladas. Llevá la cola hacia atrás, como para cerrar una puerta con ella, y dejá que las pesas bajen rozando las piernas hasta la altura de las rodillas, con la espalda recta. Vas a sentir que se estira la parte de atrás de los muslos. Subí apretando la cola."
+    },
+    {
+      "actividad": "puente_gluteos",
+      "nombre": "puente de glúteos con pausa",
+      "series": 3,
+      "reps": 12,
+      "segRep": 5,
+      "explicacion": "Igual que el puente de glúteos, pero arriba sostené tres segundos apretando fuerte la cola, y bajá despacio. Los brazos al costado del cuerpo, apoyados, ayudan a no perder el equilibrio."
+    },
+    {
+      "actividad": "zancada_atras",
+      "nombre": "zancada hacia atrás con apoyo",
+      "series": 3,
+      "reps": 10,
+      "segRep": 4,
+      "lados": [
+        "pierna derecha atrás",
+        "pierna izquierda atrás"
+      ],
+      "explicacion": "De pie al lado de la pared, con una mano apoyada. Llevá una pierna un paso largo hacia atrás y bajá hasta que esa rodilla quede cerca del piso, sin golpearla. Empujá con el talón de la pierna de adelante para volver. La rodilla de adelante no pasa la punta del pie y no se va hacia adentro. Primero la pierna derecha va atrás."
+    },
+    {
+      "actividad": "almeja",
+      "nombre": "la almeja con banda",
+      "series": 2,
+      "reps": 15,
+      "segRep": 2,
+      "lados": [
+        "pierna derecha arriba",
+        "pierna izquierda arriba"
+      ],
+      "explicacion": "Igual que la almeja, pero con la banda elástica alrededor de los muslos, apenas arriba de las rodillas. Abrí la rodilla de arriba contra la banda y cerrá despacio, controlando. Primero acostada sobre el lado izquierdo, con la pierna derecha arriba."
+    },
+    {
+      "actividad": "elevar_talones",
+      "nombre": "elevación de talones a un pie",
+      "series": 2,
+      "reps": 12,
+      "segRep": 3,
+      "lados": [
+        "pie derecho",
+        "pie izquierdo"
+      ],
+      "explicacion": "De pie frente a la pared, con las dos manos apoyadas. Levantá un pie, doblando la rodilla hacia atrás, y quedate sobre el otro. Subí en punta de pie, sostené un segundo y bajá despacio. Primero sobre el pie derecho y después sobre el izquierdo."
+    },
+    {
+      "actividad": "plancha",
+      "nombre": "plancha",
+      "series": 3,
+      "reps": 30,
+      "unidad": "segundos",
+      "prep": 8,
+      "explicacion": "Boca abajo, antebrazos apoyados con los codos justo debajo de los hombros, y las puntas de los pies apoyadas. Despegá el cuerpo hasta formar una línea recta de los talones a la cabeza. Apretá la panza y la cola, y respirá. Si no llegás al final, apoyá las rodillas y seguí."
+    },
+    {
+      "actividad": "bicho_muerto",
+      "nombre": "el bicho muerto",
+      "series": 3,
+      "reps": 12,
+      "segRep": 4,
+      "prep": 8,
+      "explicacion": "Boca arriba, brazos estirados hacia el techo y rodillas dobladas en el aire, en ángulo recto. Apretá la espalda baja contra la colchoneta. Estirá el brazo derecho hacia atrás de la cabeza y la pierna izquierda hacia adelante, sin tocar el piso, y volvé. Después el otro brazo con la otra pierna. Cada movimiento cuenta uno. La espalda baja nunca se despega."
+    },
+    {
+      "actividad": "respiracion",
+      "nombre": "respiración para volver a la calma",
+      "series": 1,
+      "reps": 60,
+      "unidad": "segundos",
+      "prep": 6,
+      "explicacion": "Acostada boca arriba, una mano en el pecho y la otra en la panza. Tomá aire por la nariz inflando la panza en cuatro tiempos, y soltalo por la boca en seis tiempos. La mano del pecho casi no se mueve. Aflojá los hombros y la mandíbula."
+    }
+  ]
+}

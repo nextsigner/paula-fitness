@@ -1,0 +1,121 @@
+{
+  "nombre": "Mes 1, rutina B: hombros, espalda, postura y cuello",
+  "descripcion": "Semanas 1 a 4. Base y técnica.",
+  "usuario": "Paula",
+  "mes": 1,
+  "tipo": "B",
+  "segDescanso": 40,
+  "ejercicios": [
+    {
+      "actividad": "rotar_hombros",
+      "nombre": "círculos de hombros",
+      "series": 1,
+      "reps": 20,
+      "segRep": 2,
+      "explicacion": "De pie o sentada, brazos sueltos al costado del cuerpo. Subí los hombros hacia las orejas, llevalos hacia atrás y bajalos, como dibujando un círculo grande. Siempre hacia atrás, despacio."
+    },
+    {
+      "actividad": "retraccion_menton",
+      "nombre": "mentón hacia atrás",
+      "series": 2,
+      "reps": 10,
+      "segRep": 4,
+      "explicacion": "Sentada derecha en la silla, sin apoyar la espalda. Con la cabeza mirando al frente, llevala hacia atrás como haciendo papada, sin bajar ni subir el mentón. Podés poner un dedo en el mentón para sentir el movimiento. Sostené dos segundos y soltá. Alinea el cuello y mejora la postura."
+    },
+    {
+      "actividad": "isometria_cuello",
+      "nombre": "isometría de cuello adelante y atrás",
+      "series": 2,
+      "reps": 10,
+      "unidad": "segundos",
+      "lados": [
+        "empujando hacia adelante",
+        "empujando hacia atrás"
+      ],
+      "prep": 6,
+      "explicacion": "Sentada derecha. Apoyá la palma de la mano en la frente y empujá la cabeza contra la mano, mientras la mano no la deja moverse: la cabeza queda quieta. Usá la mitad de tu fuerza, sin dolor, y seguí respirando. Después las dos manos van atrás de la cabeza y empujás hacia atrás."
+    },
+    {
+      "actividad": "isometria_cuello",
+      "nombre": "isometría de cuello a los costados",
+      "series": 2,
+      "reps": 10,
+      "unidad": "segundos",
+      "lados": [
+        "lado derecho",
+        "lado izquierdo"
+      ],
+      "prep": 6,
+      "explicacion": "Sentada derecha. Apoyá la mano derecha en la sien derecha, arriba de la oreja. Empujá la cabeza hacia la mano y que la mano no la deje moverse. La mitad de tu fuerza, sin dolor, y respirando. Después del lado izquierdo."
+    },
+    {
+      "actividad": "angeles_pared",
+      "nombre": "ángeles en la pared",
+      "series": 2,
+      "reps": 10,
+      "segRep": 4,
+      "explicacion": "Parada con la cola, la espalda y la cabeza apoyadas en la pared, pies un paso adelante. Brazos como candelabro: codos a la altura de los hombros, doblados, y el dorso de las manos tocando la pared. Deslizá los brazos hacia arriba sin despegar los codos ni las manos, y bajá. Si las manos no llegan a la pared, no importa: hacé hasta donde puedas."
+    },
+    {
+      "actividad": "remo_banda",
+      "nombre": "remo con banda",
+      "series": 3,
+      "reps": 12,
+      "segRep": 3,
+      "explicacion": "Sentada en la colchoneta con las piernas estiradas. Pasá la banda elástica por la planta de los pies y agarrá una punta con cada mano. Espalda derecha. Tirá llevando los codos hacia atrás, pegados al cuerpo, y juntá los omóplatos como si apretaras un lápiz entre ellos. Volvé despacio."
+    },
+    {
+      "actividad": "rotacion_externa_banda",
+      "nombre": "rotación de hombro con banda",
+      "series": 2,
+      "reps": 12,
+      "segRep": 3,
+      "lados": [
+        "mano derecha",
+        "mano izquierda"
+      ],
+      "explicacion": "De pie o sentada. Agarrá la banda con las dos manos, palmas hacia arriba, codos doblados en ángulo recto y pegados a la cintura. Sin despegar el codo del cuerpo, abrí una mano hacia afuera estirando la banda, y volvé despacio. La otra mano queda quieta. Protege el hombro en las caídas y en los agarres."
+    },
+    {
+      "actividad": "flexiones_pared",
+      "nombre": "flexiones contra la pared",
+      "series": 3,
+      "reps": 10,
+      "segRep": 3,
+      "explicacion": "Parada frente a la pared, a un brazo de distancia. Apoyá las manos a la altura del pecho, un poco más abiertas que los hombros. Con el cuerpo recto como una tabla, doblá los codos, acercá el pecho a la pared y empujá para volver."
+    },
+    {
+      "actividad": "perro_de_caza",
+      "nombre": "el perro de caza",
+      "series": 2,
+      "reps": 8,
+      "segRep": 4,
+      "lados": [
+        "brazo derecho y pierna izquierda",
+        "brazo izquierdo y pierna derecha"
+      ],
+      "explicacion": "En cuatro apoyos: manos debajo de los hombros y rodillas debajo de la cadera. Estirá al mismo tiempo un brazo hacia adelante y la pierna contraria hacia atrás, a la altura del cuerpo, sin girar la cadera. Sostené dos segundos y volvé."
+    },
+    {
+      "actividad": "brazos_en_y",
+      "nombre": "brazos en Y boca abajo",
+      "series": 2,
+      "reps": 10,
+      "segRep": 3,
+      "explicacion": "Boca abajo, con la frente apoyada en la toalla doblada. Brazos estirados hacia adelante, abiertos en forma de Y, con los pulgares hacia el techo. Juntá los omóplatos y despegá los brazos unos centímetros del piso, sin levantar la cabeza. Bajá despacio."
+    },
+    {
+      "actividad": "estiramiento_pecho",
+      "nombre": "estiramiento de pecho en la pared",
+      "series": 1,
+      "reps": 30,
+      "unidad": "segundos",
+      "lados": [
+        "brazo derecho",
+        "brazo izquierdo"
+      ],
+      "prep": 6,
+      "explicacion": "De costado a la pared. Apoyá el antebrazo en la pared, con el codo a la altura del hombro. Girá el cuerpo suavemente hacia el lado contrario hasta sentir que se estira el pecho. Sin dolor, respirando tranquila."
+    }
+  ]
+}
