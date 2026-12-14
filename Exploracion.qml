@@ -42,6 +42,9 @@ Item {
     property var principal: null    // objeto con la función hablar(t)
     property real fs: 16
     property string dicho: ""
+    // Doble toque propio (sin TalkBack): tiempo máximo entre los dos toques, en ms.
+    // Es más largo que el doble clic del sistema para no tener que tocar tan rápido.
+    property int intervaloDoble: 1200
 
     function hablar(t) { if (principal) principal.hablar(t) }
     // Voz detallada o resumida (casilla "Voz detallada" de la app)
@@ -242,6 +245,13 @@ Item {
         property bool enZona: false        // el dedo se apoyó en la franja de zonaVertical (volumen)
         property bool arrastrandoZona: false
         property bool listaTb: false       // con TalkBack: arrastre (de dos dedos) que empezó sobre una lista
+        property double ultToque: 0        // hora del primer toque de un posible doble toque
+        property real ultX: 0
+        property real ultY: 0
+        property bool segundoToque: false  // este toque puede ser el segundo de un doble toque
+        function cercaDelAnterior(x, y) {
+            return Date.now() - ultToque <= ex.intervaloDoble && Math.abs(x - ultX) + Math.abs(y - ultY) < ex.fs * 3
+        }
 
         function tocar(mx, my) {
             let it = ex.itemEn(mx, my)
@@ -266,10 +276,17 @@ Item {
             // (o el doble toque): sobre una lista no se explora, se recorre al soltar
             listaTb = ex.conTalkback() && !enZona && ex.listaEn(m.x, m.y) !== null
             if (listaTb) return
+            // Segundo toque de un doble toque: no se vuelve a describir, se activa al soltar
+            segundoToque = !ex.conTalkback() && cercaDelAnterior(m.x, m.y)
+            if (segundoToque) return
             tocar(m.x, m.y)
         }
         onPositionChanged: (m) => {
             if (pressed && listaTb) return
+            if (pressed && segundoToque) {
+                if (Math.abs(m.x - x0) + Math.abs(m.y - y0) < ex.fs * 1.5) return
+                segundoToque = false              // se movió: era exploración, no doble toque
+            }
             // Arrastre continuo en la franja del volumen: mueve el valor como un slider
             if (pressed && enZona && ex.raiz) {
                 let p0 = ex.raiz.mapFromItem(ex, x0, y0)
@@ -304,17 +321,27 @@ Item {
                 return
             }
             let dt = Date.now() - t0
+            // Doble toque propio, más lento que el del sistema
+            let movido = Math.abs(m.x - x0) + Math.abs(m.y - y0)
+            if (!ex.conTalkback() && movido < ex.fs * 1.5 && dt < 900) {
+                if (segundoToque) {
+                    segundoToque = false
+                    ultToque = 0
+                    let it = ex.itemEn(m.x, m.y)
+                    ex.activarItem(it ? it : foco)
+                } else {
+                    ultToque = Date.now(); ultX = m.x; ultY = m.y
+                }
+                return
+            }
+            segundoToque = false
             let p0 = ex.raiz.mapFromItem(ex, x0, y0)
             let p1 = ex.raiz.mapFromItem(ex, m.x, m.y)
             let dx = p1.x - p0.x, dy = p1.y - p0.y
             let minimo = Math.min(ex.raiz.width, ex.raiz.height) * 0.12
             if (dt < 450 && Math.max(Math.abs(dx), Math.abs(dy)) > minimo) ex.gesto(x0, y0, dx, dy)
         }
-        onDoubleClicked: (m) => {
-            if (ex.conTalkback()) return     // con TalkBack ya se activó en onClicked
-            let it = ex.itemEn(m.x, m.y)
-            ex.activarItem(it ? it : foco)   // en un lugar vacío: activa el último que se dijo
-        }
+        // (el doble toque sin TalkBack se resuelve en onReleased, con intervaloDoble)
         // Con TalkBack, el doble toque de TalkBack llega a la app como UN toque
         // simple en el centro del control (cuando la acción de accesibilidad no
         // lo activa). Ese toque tiene que activar, no solo describir.

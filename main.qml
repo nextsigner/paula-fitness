@@ -73,6 +73,7 @@ Window {
         property string inicioPlan: ''      // 'aaaa-mm-dd' del primer día del plan
         property string ultimaRutina: ''    // última rutina A, B o C terminada (para "Entrenar hoy")
         property bool vozDetallada: true    // la voz explica para qué sirve cada control
+        property int tiempoDoble: 1         // 0 normal, 1 lento, 2 muy lento (doble toque)
     }
 
     Connections {
@@ -412,7 +413,7 @@ Window {
             anchors.fill: parent
             spacing: app.fs * 0.3
             visible: app.vista === 'ayuda'
-            property var controles: [tAyuda, lvAyuda, bVozDet, bReiniciar, bVolverAyuda]
+            property var controles: [tAyuda, lvAyuda, bVozDet, bDoble, bReiniciar, bVolverAyuda]
             Boton {
                 id: tAyuda
                 tipo: ''; conMarco: false
@@ -439,6 +440,17 @@ Window {
                 onActivado: {
                     apps.vozDetallada = !apps.vozDetallada
                     app.hablar(apps.vozDetallada ? 'Voz que explica: activada.' : 'Voz que explica: desactivada. Ahora solo digo el nombre de cada botón.')
+                }
+            }
+            Boton {
+                id: bDoble
+                Layout.fillWidth: true
+                Layout.preferredHeight: xApp.height * 0.11
+                texto: 'Doble toque: ' + app.nombresDoble[apps.tiempoDoble]
+                ayuda: 'Cuánto tiempo podés dejar entre los dos toques. Tocá dos veces para cambiarlo'
+                onActivado: {
+                    apps.tiempoDoble = (apps.tiempoDoble + 1) % 3
+                    app.hablar('Doble toque: ' + app.nombresDoble[apps.tiempoDoble] + '. Probalo en este mismo botón.')
                 }
             }
             Boton {
@@ -486,7 +498,10 @@ Window {
         raiz: xApp
         principal: app
         fs: app.fs
+        intervaloDoble: app.msDoble[apps.tiempoDoble]
     }
+    property var msDoble: [800, 1200, 1800]
+    property var nombresDoble: ['normal', 'lento', 'muy lento']
 
     // Sombras para TalkBack (ver Sombra.qml). El orden es el de deslizar a los costados.
     Item {
@@ -760,7 +775,7 @@ Window {
     // =====================================================================
     property var temasAyuda: [
         { titulo: 'Cómo se usa la app',
-          texto: 'Pasá un dedo por la pantalla y te digo qué hay debajo. Para activar un botón, tocá dos veces. ' +
+          texto: 'Pasá un dedo por la pantalla y te digo qué hay debajo. Para activar un botón, tocá dos veces, sin apuro: si te cuesta, en Ayuda y ajustes podés poner el doble toque en lento o muy lento. ' +
                  'En las listas, deslizá con dos dedos hacia arriba o hacia abajo para ir de un elemento al otro, y tocá dos veces para elegir. ' +
                  'Con TalkBack prendido funciona igual. En la pantalla de inicio, el botón más grande, arriba, es Entrenar hoy.' },
         { titulo: 'Cómo es el plan de 3 meses',
